@@ -1,0 +1,9 @@
+# Only the backend and the README go into the worker image (worker.Dockerfile).
+*
+!README.md
+!backend/pyproject.toml
+!backend/uv.lock
+!backend/.python-version
+!backend/src/
+**/__pycache__
+**/.DS_Store
